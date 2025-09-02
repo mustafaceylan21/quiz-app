@@ -1,0 +1,52 @@
+[
+  {
+    "questionText": "Mona Lisa tablosu hangi ünlü ressama aittir?",
+    "options": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Claude Monet"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "questionText": "Su molekülünün kimyasal formülü nedir?",
+    "options": ["CO2", "O2", "H2O", "NaCl"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "questionText": "Vücudumuzdaki en büyük organ hangisidir?",
+    "options": ["Kalp", "Akciğer", "Karaciğer", "Deri"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "questionText": "Türkiye Cumhuriyeti hangi yılda kurulmuştur?",
+    "options": ["1919", "1923", "1929", "1938"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "questionText": "HTML ve CSS ile birlikte web sayfalarını dinamik hale getiren programlama dili hangisidir?",
+    "options": ["Python", "C++", "Java", "JavaScript"],
+    "correctAnswerIndex": 3
+  },
+  {
+    "questionText": "Dünya'nın uydusu olan Ay, Dünya etrafındaki bir turunu yaklaşık kaç günde tamamlar?",
+    "options": ["7", "28", "365", "1"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "questionText": "Bir kilogram kaç gramdır?",
+    "options": ["100", "1000", "10000", "10"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "questionText": "Piyanoda kaç adet beyaz tuş bulunur?",
+    "options": ["88", "52", "36", "48"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "questionText": "Cep telefonlarının işletim sistemi olarak kullanılan Android, hangi şirket tarafından geliştirilmiştir?",
+    "options": ["Apple", "Microsoft", "Google", "Samsung"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "questionText": "İstanbul'un fethi hangi padişah döneminde gerçekleşmiştir?",
+    "options": ["Yavuz Sultan Selim", "Kanuni Sultan Süleyman", "Fatih Sultan Mehmet", "II. Abdülhamit"],
+    "correctAnswerIndex": 2
+  }
+]
